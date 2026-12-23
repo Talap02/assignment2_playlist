@@ -3,7 +3,7 @@
 ## 1. Overview & Class Diagram
 This Java program models the core of a music streaming application using object-oriented programming principles, focusing on encapsulation and object relationships. An `Artist` is an immutable object whose name, genre, and debut year are validated upon creation and cannot be modified afterward. A `Song` belongs to one `Artist` (association), stores its title and duration, and tracks its play and like counts (ensuring at most one like per play). A `Playlist` manages an ordered collection of songs using a fixed-size array (aggregation), allowing the same `Song` object to be shared across multiple playlists simultaneously without duplicating it. All classes validate input parameters so invalid data never crashes the program.
 
-![UML Class Diagram](docs/classes.png)
+![UML Class Diagram](docs/Classes_diagram.png)
 
 ## 2. How to Compile and Run
 Open a terminal in the root directory of the repository (`assignment2-playlist`) and run:
